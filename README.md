@@ -5,11 +5,13 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab?style=flat-square)](https://pypi.org/project/domdrift/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](LICENSE)
 
-domdrift checks saved HTML and JSON responses against a structural contract and tells a scraper when it got a challenge page instead.
+Structural HTML and JSON contract guard for scrapers and agents — separates HTTP 200 challenge pages (`exit 3`) from real layout changes (`exit 2`) and emits `<2KB` redacted repair snapshots.
 
 ```sh
 uvx domdrift diff yesterday.html today.html
 ```
+
+![domdrift terminal demo](./assets/demo.svg)
 
 Save a contract from a known-good response. Successful checks print nothing:
 
