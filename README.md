@@ -1,5 +1,10 @@
 # domdrift
 
+[![PyPI](https://img.shields.io/pypi/v/domdrift?style=flat-square&color=0969da)](https://pypi.org/project/domdrift/)
+[![CI](https://github.com/ByKite/domdrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ByKite/domdrift/actions/workflows/ci.yml)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab?style=flat-square)](https://pypi.org/project/domdrift/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](LICENSE)
+
 domdrift checks saved HTML and JSON responses against a structural contract and tells a scraper when it got a challenge page instead.
 
 ```sh
